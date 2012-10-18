@@ -27,8 +27,8 @@ The latest release of WeBlog is Release 2.2.0. A Sitecore package of the release
 For a list of changes in this release refer to the [Change Log](/WeTeam/WeBlog/blob/master/Website/Change Log.txt)
 
 ## Documentation
-* [Installation Guide](Installation Guide)
-* [Creating and setting up your blog](Create and Setup Blog)
+* [Installation Guide](Installation-Guide)
+* [Creating and setting up your blog](Create-and-Setup-Blog)
 * [Integrating WeBlog with your Sitecore Project](Project Integration)
 * [Using Windows Live Writer](Use Windows Live Writer)
 * [Available Sidebar Components](Sidebar Components)
