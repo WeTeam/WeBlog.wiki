@@ -19,4 +19,4 @@ All processors should implement the `Sitecore.Modules.WeBlog.Pipelines.CreateCom
 **EntryID**: The ID of the entry the comment is being created against  
 **Comment**: The comment data submitted by the user  
 **CommentItem**: The comment item once created. This property is null when the pipeline starts and is populated by the `CreateCommentItem` processor  
-** Database**: The database the entry is being created in  
+**Database**: The database the entry is being created in
