@@ -32,7 +32,7 @@ Documentation is currently being migrated over from [trac](http://trac.sitecore.
 
 * [Installation Guide](wiki/Installation-Guide)
 * [Creating and setting up your blog](wiki/Create-and-Setup-Blog)
-* \[Integrating WeBlog with your Sitecore Project](Project Integration)
+* [Integrating WeBlog with your Sitecore Project](Project-Integration)
 * \[Using Windows Live Writer](Use Windows Live Writer)
 * \[Available Sidebar Components](Sidebar Components)
 * \[Running in a Multi-server Environment](Multi Server Setup)
