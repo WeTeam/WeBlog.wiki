@@ -9,6 +9,7 @@ AddThis is usable without an account, and is enabled by default.
 [[addthis.png]]
 
 Creating an AddThis account provides you with useful analytics on sharing activity. To setup an AddThis account with WeBlog:
+
 1. [Register for an AddThis account](https://www.addthis.com/register)
 1. While signed in to AddThis, go into your Account Settings.
 1. Navigate to your Profiles.
@@ -24,6 +25,7 @@ A ShareThis component is available, but requires a ShareThis account.
 [[sharethis.png]]
 
 To use ShareThis:
+
 1. [Sign up for a ShareThis account](http://sharethis.com/register)
 1. Go into the My Account area.
 1. Copy your Publisher ID.
