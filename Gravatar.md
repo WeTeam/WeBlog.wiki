@@ -5,6 +5,7 @@ A [Gravatar](http://en.gravatar.com/) is a "globally recognized Avatar" that can
 [[gravatars.png]]
 
 To enable Gravatars:
+
 1. Go to your blog home item, and check "Enable Gravatar."
 1. Specify the size of the Gravatar as you'd like to display it (Gravatars are square).
 1. Choose a default Gravatar icon style.
