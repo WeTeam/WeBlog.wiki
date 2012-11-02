@@ -4,8 +4,8 @@ The summary displayed for a post on a list page (blog list page, category list p
 
 The pipeline passes an argument of `Sitecore.Modules.WeBlog.Pipelines.GetSummary.GetSummaryArgs` between the pipeline processors. The following list describes the properties of the argument.
 
-**Entry**: Gets or sets the `EntryItem` the summary is being generated for
-**Summary**: Gets or sets the summary for the `EntryItem`
+_Entry_: Gets or sets the `EntryItem` the summary is being generated for  
+_Summary_: Gets or sets the summary for the `EntryItem`  
 
 Any of the processors may manipulate the `Summary` property as appropriate.
 
@@ -17,29 +17,26 @@ The `GetSummary` pipeline is executed using the `Sitecore.Pipelines.CorePipeline
 WeBlog contains the following pipeline processors which can be arranged in any fashion and order.
 
 ## AutoGenerate ##
-**FQN:** `Sitecore.Modules.WeBlog.Pipelines.GetSummary.AutoGenerate, Sitecore.Modules.WeBlog`
-
-**Purpose:** Auto generates a summary from a field, optionally stripping tags.
+_FQN:_ `Sitecore.Modules.WeBlog.Pipelines.GetSummary.AutoGenerate, Sitecore.Modules.WeBlog`  
+_Purpose:_ Auto generates a summary from a field, optionally stripping tags.  
 
 ### Properties ###
-**MaximumCharacterCount:** (int) Defines the maximum number of characters to include in the summary.
-**StripTags:** (bool) Determines if tags should be stripped from the field content and only the textual content used.
-**MoreString:** (string) The text to add to the end of the summary if the field was truncated
-**FieldName:** (string) The name of the field to pull the content from
+_MaximumCharacterCount:_ (int) Defines the maximum number of characters to include in the summary.  
+_StripTags:_ (bool) Determines if tags should be stripped from the field content and only the textual content used.  
+_MoreString:_ (string) The text to add to the end of the summary if the field was truncated  
+_FieldName:_ (string) The name of the field to pull the content from  
 
 ## FirstContentBlock ##
-**FQN:** `Sitecore.Modules.WeBlog.Pipelines.GetSummary.FirstContentBlock, Sitecore.Modules.WeBlog`
-
-**Purpose:** Extracts the summary as the content before a specified delimiter element from a specified field.
+_FQN:_ `Sitecore.Modules.WeBlog.Pipelines.GetSummary.FirstContentBlock, Sitecore.Modules.WeBlog`  
+_Purpose:_ Extracts the summary as the content before a specified delimiter element from a specified field.  
 
 ### Properties ###
-**XPath:** (string) An XPath expression to select the delimiting element.
-**FieldName:** (string) The name of the field to pull the content from
+_XPath:_ (string) An XPath expression to select the delimiting element.  
+_FieldName:_ (string) The name of the field to pull the content from  
 
 ## FromField ##
-**FQN:** `Sitecore.Modules.WeBlog.Pipelines.GetSummary.FromField, Sitecore.Modules.WeBlog`
-
-**Purpose:** Uses a field of the `EntryItem` as the summary
+_FQN:_ `Sitecore.Modules.WeBlog.Pipelines.GetSummary.FromField, Sitecore.Modules.WeBlog`  
+_Purpose:_ Uses a field of the `EntryItem` as the summary  
 
 ### Properties ###
-**FieldName:** (string) The name of the field to pull the content from
+_FieldName:_ (string) The name of the field to pull the content from  
