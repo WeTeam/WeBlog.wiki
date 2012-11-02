@@ -6,6 +6,7 @@ WeBlog allows you to use your own templates for entries, categories, and comment
 Even if you are deploying a single blog without any template modifications, you may want to consider creating your own Entry and Category templates anyway. This allows you to modify Standard Values presentation settings without touching the WeBlog default templates, potentially easing future upgrades.
 
 The steps to utilize custom templates on your blog are as follows:
+
 1. Create new templates for the desired WeBlog entities. Ensure your template(s) inherit from the appropriate !WeBlog default templates.
   a. Entry - `/sitecore/templates/Modules/WeBlog/BlogEntry`
   a. Category - `/sitecore/templates/Modules/WeBlog/BlogCategory`
@@ -20,7 +21,6 @@ The steps to utilize custom templates on your blog are as follows:
 
 The two configuration updates can be accomplished by creating a `WeBlog.Custom.config` in `App_Config\Include` and "patching" the base WeBlog.config. For example:
 
-`
 	<?xml version="1.0"?>
 	<configuration xmlns:patch="http://www.sitecore.net/xmlconfig/">
 		<sitecore>
@@ -70,4 +70,4 @@ The two configuration updates can be accomplished by creating a `WeBlog.Custom.c
 			</search>
 		</sitecore>
 	</configuration>
-`
+
