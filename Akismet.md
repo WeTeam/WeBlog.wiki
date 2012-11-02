@@ -3,6 +3,7 @@
 [Akismet](http://akismet.com/) is a comment spam prevention service which can be used by websites to automatically classify a comment as safe or as spam. It is a commercial service with a free option for personal websites. Refer to the Pricing & Sign Up page at <https://akismet.com/signup/> for more details.
 
 To enable Akismet on your WeBlog site:
+
 1. Sign up with Akismet and receive your API key
 1. Enter your Akismet API key in the `WeBlog.Akismet.APIKey` Sitecore setting in a configuration file (`App_Config\Include\WeBlog.config`)
 1. Ensure the `Enable Akismet` field on the blog home item is ticked
