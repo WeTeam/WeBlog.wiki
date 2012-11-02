@@ -2,7 +2,7 @@
 
 WeBlog 2.0 allows you to import a [Wordpress Export XML file](http://codex.wordpress.org/Tools_Export_Screen). By using in to the Sitecore desktop mode you can start the import wizard.
 
-You can find the wizard at Sitecore > All Applications > WeBlog > Import Wordpress Blog
+You can find the wizard from the Sitecore menu > Control Panel > Database > Import Wordpress Blog
 
 [[menu item.png]]
 
