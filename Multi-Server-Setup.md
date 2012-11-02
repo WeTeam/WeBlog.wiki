@@ -15,7 +15,6 @@ The `App_Config\Include\WeBlog.config` file contains sample WCF configuration fo
 ## Authoring Server Configuration ##
 The authoring server will host the WCF service which is exposed by the `Sitecore.Modules.WeBlog.Services.CommentService` class. The following sample configuration shows what should be added to the `web.config` file to host the service.
 
-`
 	<configuration>
 		<system.serviceModel>
 			<behaviors>
@@ -38,12 +37,10 @@ The authoring server will host the WCF service which is exposed by the `Sitecore
 			</services>
 		</system.serviceModel>
 	</configuration>
-`
 
 ## Delivery Server Configuration ##
 The delivery server also needs to be configured to call the WCF service on the authoring server rather than trying to create the comment in the locally connected `master` database. The following sample configuration shows what should be added to the `web.config` file to host the service.
 
-`
 	<configuration>
 		<system.serviceModel>
 			<client>
@@ -57,12 +54,9 @@ The delivery server also needs to be configured to call the WCF service on the a
 			</client>
 		</system.serviceModel>
 	</configuration>
-`
 
 **Note:** Replace `[authoring server address]` above with the address of the application hosting the WCF server (Sitecore authoring server)
 
 You'll also need to configure WeBlog to use the WCF server by changing the `WeBlog.CommentService.Enable` Sitecore setting to true. You'll find this setting in the `App_Config\Include\WeBlog.config` file.
 
-`
 	<setting name="WeBlog.CommentService.Enable" value="true"/>
-`
