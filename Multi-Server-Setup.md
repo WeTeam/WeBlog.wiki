@@ -60,3 +60,6 @@ The delivery server also needs to be configured to call the WCF service on the a
 You'll also need to configure WeBlog to use the WCF server by changing the `WeBlog.CommentService.Enable` Sitecore setting to true. You'll find this setting in the `App_Config\Include\WeBlog.config` file.
 
 	<setting name="WeBlog.CommentService.Enable" value="true"/>
+
+## HTTP Activation of WCF service ##
+To allow WCF services to be activated by an HTTP request, make sure to enable the HTTP WCF activation components in Windows setup. **todo**
