@@ -12,3 +12,8 @@ Please submit an issue with URL if you'd like a link added to this list!
 * http://www.virginactive.co.uk/active-matters/blog
 * http://www.moodkids.nl/nl-nl/blogs.aspx
 * http://www.noord-holland.com/nl-NL/Blog
+* http://www.fuseit.com/FuseITBlog.aspx
+* http://www.uponorpro.com/en/ProTalk-Blog
+* http://www.wennsoft.com/Community/WennSoft-Blog.aspx
+* http://www.velcro.com/Blog.aspx
+* http://www.magenium.com/en/Techblog
