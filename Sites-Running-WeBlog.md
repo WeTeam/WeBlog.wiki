@@ -1,3 +1,4 @@
+Please submit an issue with URL if you'd like a link added to this list!
 
 
 * http://www.koss.com/community
