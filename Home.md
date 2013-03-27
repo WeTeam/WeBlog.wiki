@@ -26,6 +26,9 @@ The latest release of WeBlog is Release 2.2.0. A Sitecore package of the release
 
 For a list of changes in this release refer to the [Change Log](/WeTeam/WeBlog/blob/master/Website/Change Log.txt)
 
+## Sites Running WeBlog
+[Check out the list!](wiki/Sites-Running-WeBlog)
+
 ## Documentation
 
 Documentation is currently being migrated over from [trac](http://trac.sitecore.net/WeBlog)
