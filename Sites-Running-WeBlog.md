@@ -17,3 +17,4 @@ Please submit an issue with URL if you'd like a link added to this list!
 * http://www.wennsoft.com/Community/WennSoft-Blog.aspx
 * http://www.velcro.com/Blog.aspx
 * http://www.magenium.com/en/Techblog
+* http://www.yokohama.com.au/News-and-Blog.aspx
