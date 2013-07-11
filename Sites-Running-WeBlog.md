@@ -20,3 +20,4 @@ Please submit an issue with URL if you'd like a link added to this list!
 * http://www.yokohama.com.au/News-and-Blog.aspx
 * http://www.sweatybands.com/Sweaty%20Blog
 * http://www.nishtechinc.com/Blog
+* http://www.ipointsystems.com/ipsblog/
