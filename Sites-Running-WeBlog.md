@@ -22,3 +22,4 @@ Please submit an issue with URL if you'd like a link added to this list!
 * http://www.nishtechinc.com/Blog
 * http://www.ipointsystems.com/ipsblog/
 * http://www.saga.co.uk/blogs.aspx
+* http://www.hansondodge.com/blog
