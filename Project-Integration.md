@@ -2,4 +2,5 @@
 
 The following tutorial video gives an introduction to WeBlog, and using the Nicam demo site shows how you can integrate WeBlog into your existing Sitecore site.
 
-[http://www.youtube.com/watch?v=DGlyYP4PK28](Watch the Video on YouTube)
+[Watch the Video on Youtube](http://www.youtube.com/watch?v=DGlyYP4PK28)
+
