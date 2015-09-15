@@ -1,6 +1,6 @@
 # Welcome to the WeBlog module #
 
-WeBlog is a blog module for Sitecore 6.2+. It is the successor to the [EviBlog](http://trac.sitecore.net/EviBlog) module.
+WeBlog is a blog module for Sitecore 7.0+. It is the successor to the [EviBlog](http://trac.sitecore.net/EviBlog) module.
 
 ## Features ##
 * Windows Live Writer integration (MetaWeblog API)
@@ -22,7 +22,7 @@ Most importantly, WeBlog has been architected to allow you to easily integrate i
 
 ## Latest Release ##
 
-The latest release of WeBlog is Release 2.3.0. A Sitecore package of the release can be found on the [Sitecore Marketplace](http://marketplace.sitecore.net/en/Modules/WeBlog.aspx)
+The latest release of WeBlog is Release 2.4.0. A Sitecore package of the release can be found on the [Sitecore Marketplace](http://marketplace.sitecore.net/en/Modules/WeBlog.aspx)
 
 For a list of changes in this release refer to the [Change Log](/WeTeam/WeBlog/blob/master/Website/Change Log.txt)
 
