@@ -1,7 +1,6 @@
 Please submit an issue with URL if you'd like a link added to this list!
 
 
-* http://www.koss.com/community
 * http://blog.redarrowsoftware.com/
 * http://www.hhogdev.com/Blog.aspx
 * http://www.techphoria414.com/Blog
