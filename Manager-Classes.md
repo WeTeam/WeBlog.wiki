@@ -13,4 +13,4 @@ For example, to obtain an instance of the `EntryManager` class, use `ManagerFact
 The concrete types to use for each of the manager classes are defined in the `App_Config\Include\WeBlog.config` file in the Sitecore settings `WeBlog.Implementation.`. To override a specific manager class:
 
 1. Create a new class which implements the appropriate interface for the manager class being overridden.
-1. Update the `App_Config\Include\WeBlog.config` file (or other configuration patch file) and update the Sitecore setting referring to the manager class being overridden and update it to the class name created above.
+1. Update the `App_Config\Include\WeBlog.config` file (or other configuration patch file) and update the Sitecore setting referring to the manager class being overridden and update it to the class name created above. If the new class is in different assembly, you need to use the fully qualified assembly name.
