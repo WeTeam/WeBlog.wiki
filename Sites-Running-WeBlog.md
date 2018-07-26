@@ -16,3 +16,4 @@ Please submit an issue with URL if you'd like a link added to this list!
 * [http://www.mch-group.com](http://www.mch-group.com/de-CH/News/Medienmitteilungen.aspx)
 * [http://www.muba.ch](http://www.muba.ch/de-CH/FuerMedien/FuerIhreBerichterstattung/Medienmitteilungen.aspx)
 * [http://www.fatprophets.com](http://www.fatprophets.com)
+* [https://www.leedsbeckett.ac.uk/blogs](https://www.leedsbeckett.ac.uk/blogs)
