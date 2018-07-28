@@ -1,6 +1,7 @@
 Please submit an issue with URL if you'd like a link added to this list!
 
 * http://www.techphoria414.com/Blog (uses Disqus)
+* http://www.leedsbeckett.ac.uk/blogs/ (uses Disqus)
 * http://sitecore.unic.com/
 * http://surgeryvp.com/Blog
 * http://www.virginactive.co.uk/active-matters/blog
