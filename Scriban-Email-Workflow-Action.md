@@ -20,9 +20,9 @@ The following variables are added to the Scriban context and made available to t
 | `args` | `Sitecore.Workflows.Simple.WorkflowPipelineArgs` | The arguments of the current workflow invocation |
 | `item` | `Sitecore.Data.Items.Item` | The item traversing the workflow |
 | `actionItem` | `Sitecore.Data.Items.ProcessorItem` | The workflow action item being invoked |
-| `history` | `Sitecore.Workflows.WorkflowEvent[] | The workflow history for the item traversing the workflow |
+| `history` | `Sitecore.Workflows.WorkflowEvent[]` | The workflow history for the item traversing the workflow |
 | `state` | `Sitecore.Workflows.WorkflowState` | The workflow state the item is in |
-| `nextState` | `Sitecore.Data.Items.Item | The definition item for the next workflow state the item is traversing to |
+| `nextState` | `Sitecore.Data.Items.Item` | The definition item for the next workflow state the item is traversing to |
 | `user` | `Sitecore.Security.Accounts.User` | The current user from the Sitecore context |
 | `site` | `Sitecore.Sites.SiteContext` | The current site from the Sitecore context |
 | `entry` | `Sitecore.Modules.WeBlog.Data.Items.EntryItem` | The closest WeBlog entry item to the item traversing the workflow |
