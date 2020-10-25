@@ -42,7 +42,7 @@ There are a number of different components which can be included in the sidebar 
 
 [[Entry sidebar.png]]
 
-Refer to the [Sidebar-Components] page for details on each component.
+Refer to the [Sidebar Components](Sidebar-Components) page for details on each component.
 
 ## Setting up the RSS feeds for your blog ##
 
