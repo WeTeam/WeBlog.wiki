@@ -12,9 +12,11 @@ When you created a new blog, you need to fill in some settings.
 
 If using the Experience Editor, click on the `Blog` button in the `Settings` chunk of the `WeBlog` tab on the ribbon.
 
-[[Blog Settings.png]]
+[[EE ribbon.png]]
 
 Here you can enter the name of the blog you want to create and your email as well as some settings for your blog.
+
+[[Blog Settings.png]]
 
 These settings are fields on the blog item. You can also edit them directly using the Content Editor.
 
