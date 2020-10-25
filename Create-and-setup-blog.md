@@ -2,75 +2,48 @@
 
 ## Create new blog ##
 
-To create a new blog you can create a new item from `/sitecore/templates/branches/modules/weblog/blog`. The branch template will create a new blog for you, and also all standard folders and items.
+To create a new blog using the MVC components, create a new item from the `/sitecore/templates/Branches/Modules/WeBlog/Blog MVC` branch template. The branch template will create a new blog for you, and also all standard folders and items.
+
+:warning: You can use the `/sitecore/templates/Branches/Modules/WeBlog/Blog WebForms` branch template to create a blog using WebForms components. WeBlog versions 4.1 and prior support WebForms.
 
 [[Create a blog.png]]
 
-When you created a new blog, you need to fill in some settings. You can do this by clicking on the `Blog settings` button in the blog ribbon.
+When you created a new blog, you need to fill in some settings.
+
+If using the Experience Editor, click on the `Blog` button in the `Settings` chunk of the `WeBlog` tab on the ribbon.
 
 [[Blog Settings.png]]
 
 Here you can enter the name of the blog you want to create and your email as well as some settings for your blog.
 
-Now that you have created your first blog it is time to populate it with some entries. So click the new entry button and enter the name of your entry and you should get a new entry
-that you can edit in the page editor like so:
+These settings are fields on the blog item. You can also edit them directly using the Content Editor.
 
-[[WeBlog3.png]]
+Now that you have created your first blog it is time to populate it with some entries. So click the `New Entry` button on the `WeBlog` tab of the Experience Editor and enter the name of your entry.
 
-All the fields are edible with inline editing.
+WeBlog fully supports the Experience Editor, so fields of the entry can be edited inline.
 
-If you need to go back and change the title for your blog or some of the other settings that you set when first creating the blog, you can simply click the blog button in the settings chunk to get this window.
+If you need to go back and change the title for your blog or some of the other settings that you set when first creating the blog, you can simply click the `Blog` button in the `Settings` chunk on the `WeBlog` tab of the ribbon to edit the settings.
 
-[[WeBlog4.png]]
+The settings of the entry can be edited by clicking the `Entry` button in the `Settings` chunk of the `WeBlog` tab on the ribbon.
 
-The same can be done for the entry that you created in which you will see something like this
-
-[[WeBlog5.png]]
+[[Entry Settings.png]]
 
 ## What you get in the content tree when you create a new blog (RSS, categories) ##
 
-When you have created your blog besides being able to edit it in the page designer some items are also created in the Content Editor.
+When you have created your blog besides being able to edit it in the Experience Editor some items are also created in the Content Tree.
 
-[[WeBlog6.png]]
+[[Content Tree.png]]
 
-Here you can edit the same information as in the page designer and as well as the configuration for the RSS feed for your blog. You can read more about the RSS settings in the Setting up the RSS feeds for your blog section below.
+Here you can edit the same information as in the Experience Editor as well as the configuration for the RSS feed for your blog. You can read more about the RSS settings in the 'Setting up the RSS feeds for your blog' section below.
 
-## What controls do you have available to add to your blog. ##
+## What components do you have available to add to your blog. ##
 
-In the blog sidebar you have a number of controls that you can add in order to customize the look of your blog.
+There are a number of different components which can be included in the sidebar of the blog. These components allow the user to navigate to or list different entries.
 
-You can list the different categories that you have used on your posts and there is also a tag cloud so you can filter your posts by your defined categories and tags that you have on your blog entries.
+[[Entry sidebar.png]]
 
-You also get a control to view the latest comments for your blog and the administration control informs you what user you are logged in with.
-
-## Themes ##
-
-Customizing an existing theme or creating your own is as simple as editing a style sheet file.  In the Content Editor on the blog item you can in the blog settings section find the theme.
-
-[[WeBlog7.png]]
-
-This is pointing to a section under `system/modules/WeBlog/Themes`. You need to register your theme if you are creating a new one here.
-
-[[WeBlog8.png]]
+Refer to the [Sidebar-Components] page for details on each component.
 
 ## Setting up the RSS feeds for your blog ##
 
-In the content editor you should have a RSS icon where you can customize the blogs RSS feed.
-
-[[WeBlog9.png]]
-
-In the data section you can set the title used for the feed as well as a description.
-
-[[WeBlog10.png]]
-
-Additional metadata 
-
-[[WeBlog11.png]]
-
-In the Caching field you can set the duration in the time span format (00:00:00)
-
-[[WeBlog12.png]]
-
-In the Extensibility field you can enter the name of the class where you have overridden the default feed behavior.
-
-[[WeBlog13.png]]
+The `Blog entries` child item under the blog item is the RSS feed for the blog. The feed is a standard Sitecore RSS feed item and can be customized as any other RSS feed item is. The fields of the item allow setting the Sitecore query used to populate the feed, the title and description of the feed, and cache settings. The `Items` fields has been pre-populated with a Sitecore query to read the entries from the current blog. If you're using a customized entry template, update the query to select entries based on the custom template.
