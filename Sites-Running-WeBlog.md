@@ -1,4 +1,4 @@
-Please submit an issue with URL if you'd like a link added to this list!
+WeBlog is an open source module, so we have no idea who is using it. Some users over the years have informed us of their use and they've been added to the following list.
 
 * http://www.techphoria414.com/Blog (uses Disqus)
 * http://www.leedsbeckett.ac.uk/blogs/ (uses Disqus)
@@ -17,3 +17,5 @@ Please submit an issue with URL if you'd like a link added to this list!
 * [http://www.mch-group.com](http://www.mch-group.com/de-CH/News/Medienmitteilungen.aspx)
 * [http://www.muba.ch](http://www.muba.ch/de-CH/FuerMedien/FuerIhreBerichterstattung/Medienmitteilungen.aspx)
 * [http://www.fatprophets.com](http://www.fatprophets.com)
+
+If you'd like to add your own implementation to the list, please submit an issue with the URL of your site.

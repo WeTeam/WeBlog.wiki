@@ -6,7 +6,7 @@
 1. Select the fourth option (select Other blog service)  
 [[livewriter_2.gif]]
 1. Enter the url to your blog. (Make sure you have enabled Windows Live Writer Integration within your blog settings)
-1. Enter the username and password (eg sitecore\admin / b)
+1. Enter the username, including the Sitecore domain (eg: sitecore\admin), and password
 1. Click next
 1. You can now let Windows Live Writer create a temporary post  
 [[livewriter_3.gif]]

@@ -1,4 +1,6 @@
-# Using ReCAPTCHA #
+# Using ReCAPTCHA - Obsolete #
+
+:exclamation: This documentation is for WeBlog 4.0.x and ealier. Is it not relevant to latest WeBlog releases.
 
 WeBlog by default uses [MSCaptcha](http://www.mondor.org/captcha.aspx) for comment spam prevention. You may prefer to use [Google's reCAPTCHA](http://www.google.com/recaptcha) because of its security, for consistency with other CAPTCHA use on your site, or because you want to help digitize books.
 
